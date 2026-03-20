@@ -66,6 +66,21 @@ npm run dev
 
 Visit: http://localhost:3000
 
+## Demo & Screenshots
+
+### Dashboard Overview
+
+The application provides an intuitive React-based dashboard for submitting tasks and monitoring their status:
+
+![Distributed Task Queue Dashboard](./app-main.png)
+
+**Features shown:**
+- **Task Selector** - Choose from available task types (send_email, process_image, export_data)
+- **Arguments Editor** - Input JSON arguments for selected task
+- **Submit Button** - Queue the task for processing
+- **Active Tasks List** - Real-time view of queued and processing tasks
+- **Status Tracking** - Monitor task progress and results
+
 ## API Endpoints
 
 ### Submit Task
